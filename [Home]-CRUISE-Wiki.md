@@ -4,9 +4,10 @@ Members and Affiliates
 Current PhD Students:
 1. Amin Sadri – Mining human mobility patterns
 1. Wei Shao – Spatio temporal clustering and prediction for urban intelligence
-1. Irvan Bastian Arief – Indoor occupancy prediction with ambient sensors
+1. Irvan Bastian Arief **[Building Utilisation Analytics]**  
+⋅⋅⋅ Human occupancy counting and thermal comfort prediction with ambient sensing
 1. Mohammad Saiedur Rahaman – Context-aware analysis and modelling of trips
-1. Jonathan Liono – Multi-context multi-activity recognition from sensor streams
+1. Jonathan Liono – Multi-context recognition and situation inference from sensor streams
 1. Hui Song – Evolutionary learning for electricity consumption prediction
 1. Shakila Khan Rumi – Analysis and prediction of crime and urban dynamics
 
