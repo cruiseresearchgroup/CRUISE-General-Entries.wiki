@@ -12,7 +12,7 @@ Current PhD Students:
 1. Shakila Khan Rumi – Analysis and prediction of crime and urban dynamics
 
 Faculty Members:
-1. Flora Salim, Senior Lecturer
+1. Dr. Flora Salim, Senior Lecturer
 1. Dr. Yongli Ren, Lecturer
 
 Past Members:
