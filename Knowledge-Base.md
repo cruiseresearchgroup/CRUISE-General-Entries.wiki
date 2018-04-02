@@ -38,3 +38,10 @@ Our research group covers the following domains:
    Researchers:
    * **Amin Sadri**. Related repositories: 
       * [Shrink: Distance preserving graph compression](https://github.com/cruiseresearchgroup/Graph-Compression-Shrink-)
+
+1. Data Collection and Crowdsensing
+
+   Researchers:
+   * **Jonathan Liono**. Related repositories: 
+      * [UTE: A Ubiquitous Data Exploration Platform for Mobile Sensing Experiments](https://github.com/cruiseresearchgroup/utecloud-ror)
+
