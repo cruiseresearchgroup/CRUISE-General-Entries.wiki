@@ -6,7 +6,7 @@ Our research group covers the following domains:
       * **Hui Song**. Related repositories: 
          * [Multivariate Electricity Consumption Prediction with Extreme Learning Machine](https://github.com/cruiseresearchgroup/Evolutionary-Multivariate-Electricity-Consumption-Prediction) 
 
-1. **Human Occupancy Counting and Room Utilisation Prediction**
+   1. **Human Occupancy Counting and Room Utilisation Prediction**
       
       Researchers: 
       * **Irvan B. Arief-Ang**. Related repositories: 
