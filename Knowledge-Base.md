@@ -17,7 +17,7 @@ Our research group covers the following domains:
 
    Researchers:
    * **Amin Sadri**. Related repositories: 
-      * [(IGTS) Temporal Segmentation for multivariate time series](https://github.com/cruiseresearchgroup/IGTS-Temporal-Segmentation)
+      * [Information gain-based metric for recognizing transitions in human activities](https://github.com/cruiseresearchgroup/IGTS-Temporal-Segmentation)
    * **Jonathan Liono**. Related repositories: 
       * [Optimal time window for temporal segmentation of sensor streams in multi-activity recognition](https://github.com/cruiseresearchgroup/OPTWIN)
 
