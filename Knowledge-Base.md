@@ -1,19 +1,19 @@
 Our research group covers the following domains: 
-1. Time Series Prediction
+1. **Time Series Prediction**
    1. Electricity Consumption Prediction
 
       Researchers: 
       * **Hui Song**. Related repositories: 
          * [Multivariate Electricity Consumption Prediction with Extreme Learning Machine](https://github.com/cruiseresearchgroup/Evolutionary-Multivariate-Electricity-Consumption-Prediction) 
 
-   1. Human Occupancy Counting and Room Utilisation Prediction
+1. **Human Occupancy Counting and Room Utilisation Prediction**
       
       Researchers: 
       * **Irvan B. Arief-Ang**. Related repositories: 
          * [Human occupancy recognition with multivariate ambient sensors](https://github.com/cruiseresearchgroup/Human-occupancy-recognition-with-multivariate-ambient-sensors) 
          * [RUP: Large Room Utilisation Prediction with carbon dioxide sensor](https://github.com/cruiseresearchgroup/RUP-Large-Room-Utilisation-Prediction) 
 
-1. Activity and Context Recognition
+1. **Activity and Context Recognition**
 
    Researchers:
    * **Amin Sadri**. Related repositories: 
@@ -21,7 +21,7 @@ Our research group covers the following domains:
    * **Jonathan Liono**. Related repositories: 
       * [Optimal time window for temporal segmentation of sensor streams in multi-activity recognition](https://github.com/cruiseresearchgroup/OPTWIN)
 
-1. Big Spatio-temporal Mobility and Urban Analytics
+1. **Big Spatio-temporal Mobility and Urban Analytics**
 
    Researchers:
    * **Wei Shao**. Related repositories: 
@@ -33,13 +33,13 @@ Our research group covers the following domains:
    * **Erica Rosalina**. Related repositories: 
       * [Automated density-based clustering of spatial urban data for interactive data exploration](https://github.com/cruiseresearchgroup/Automated-density-based-clustering-for-interactive-data-exploration)
 
-1. Data Compression and Summarisation
+1. **Data Compression and Summarisation**
 
    Researchers:
    * **Amin Sadri**. Related repositories: 
       * [Shrink: Distance preserving graph compression](https://github.com/cruiseresearchgroup/Graph-Compression-Shrink-)
 
-1. Data Collection and Crowdsensing
+1. **Data Collection and Crowdsensing**
 
    Researchers:
    * **Jonathan Liono**. Related repositories: 
