@@ -12,3 +12,29 @@ Our research group covers the following domains:
       * **Irvan B. Arief-Ang**. Related repositories: 
          * [Human occupancy recognition with multivariate ambient sensors](https://github.com/cruiseresearchgroup/Human-occupancy-recognition-with-multivariate-ambient-sensors) 
          * [RUP: Large Room Utilisation Prediction with carbon dioxide sensor](https://github.com/cruiseresearchgroup/RUP-Large-Room-Utilisation-Prediction) 
+
+1. Activity and Context Recognition
+
+   Researchers:
+   * **Amin Sadri**. Related repositories: 
+      * [(IGTS) Temporal Segmentation for multivariate time series](https://github.com/cruiseresearchgroup/IGTS-Temporal-Segmentation)
+   * **Jonathan Liono**. Related repositories: 
+      * [Optimal time window for temporal segmentation of sensor streams in multi-activity recognition](https://github.com/cruiseresearchgroup/OPTWIN)
+
+1. Big Spatio-temporal Mobility and Urban Analytics
+
+   Researchers:
+   * **Wei Shao**. Related repositories: 
+      * [Travelling Officer Problem: Managing Car Parking Violations Efficiently Using Sensor Data](https://github.com/cruiseresearchgroup/TOP)
+   * **Mohammad Saiedur Rahaman**. Related repositories: 
+      * [CAPRA: A contour-based accessible path routing algorithm](https://github.com/cruiseresearchgroup/CAPRA-Accessible-Path-Routing)
+   * **Lishan Cui**. Related repositories: 
+      * [Topical Event Detection on Twitter](https://github.com/cruiseresearchgroup/Topical-Event-Detection-on-Twitter)
+   * **Erica Rosalina**. Related repositories: 
+      * [Automated density-based clustering of spatial urban data for interactive data exploration](https://github.com/cruiseresearchgroup/Automated-density-based-clustering-for-interactive-data-exploration)
+
+1. Data Compression and Summarisation
+
+   Researchers:
+   * **Amin Sadri**. Related repositories: 
+      * [Shrink: Distance preserving graph compression](https://github.com/cruiseresearchgroup/Graph-Compression-Shrink-)
