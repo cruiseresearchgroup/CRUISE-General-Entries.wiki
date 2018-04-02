@@ -6,7 +6,7 @@ Our research group covers the following domains:
       * **Hui Song**. Related repositories: 
          * [Multivariate Electricity Consumption Prediction with Extreme Learning Machine](https://github.com/cruiseresearchgroup/Evolutionary-Multivariate-Electricity-Consumption-Prediction) 
 
-   1. **Human Occupancy Counting and Room Utilisation Prediction**
+   1. Human Occupancy Counting and Room Utilisation Prediction
       
       Researchers: 
       * **Irvan B. Arief-Ang**. Related repositories: 
@@ -33,15 +33,10 @@ Our research group covers the following domains:
    * **Erica Rosalina**. Related repositories: 
       * [Automated density-based clustering of spatial urban data for interactive data exploration](https://github.com/cruiseresearchgroup/Automated-density-based-clustering-for-interactive-data-exploration)
 
-1. **Data Compression and Summarisation**
+1. **Data Collection, Compression and Summarisation**
 
    Researchers:
    * **Amin Sadri**. Related repositories: 
       * [Shrink: Distance preserving graph compression](https://github.com/cruiseresearchgroup/Graph-Compression-Shrink-)
-
-1. **Data Collection and Crowdsensing**
-
-   Researchers:
    * **Jonathan Liono**. Related repositories: 
       * [UTE: A Ubiquitous Data Exploration Platform for Mobile Sensing Experiments](https://github.com/cruiseresearchgroup/utecloud-ror)
-
