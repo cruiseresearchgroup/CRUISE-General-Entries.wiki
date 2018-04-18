@@ -13,7 +13,7 @@ Our research group covers the following domains:
          * [Human occupancy recognition with multivariate ambient sensors](https://github.com/cruiseresearchgroup/Human-occupancy-recognition-with-multivariate-ambient-sensors)
          * [SD-HOC: Seasonal Decomposition Algorithm for Mining Lagged Time Series](https://github.com/cruiseresearchgroup/SD-HOC-Seasonal-Decomposition-Algorithm-for-Mining-Lagged-Time-Series)
          * [DA-HOC: Semi-supervised Domain Adaptation for Room Occupancy Prediction using CO<sub>2</sub> Sensor Data](https://github.com/cruiseresearchgroup/DA-HOC-Semi-supervised-Domain-Adaptation-Prediction)
-         * [RUP: Large Room Utilisation Prediction with carbon dioxide sensor](https://github.com/cruiseresearchgroup/RUP-Large-Room-Utilisation-Prediction) 
+         * [RUP: Large Room Utilisation Prediction with Carbon Dioxide Sensor](https://github.com/cruiseresearchgroup/RUP-Large-Room-Utilisation-Prediction) 
 
 1. **Activity and Context Recognition**
 
