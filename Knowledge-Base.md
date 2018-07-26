@@ -42,3 +42,4 @@ Our research group covers the following domains:
       * [Shrink: Distance preserving graph compression](https://github.com/cruiseresearchgroup/Graph-Compression-Shrink-)
    * **Jonathan Liono**. Related repositories: 
       * [UTE: A Ubiquitous Data Exploration Platform for Mobile Sensing Experiments](https://github.com/cruiseresearchgroup/utecloud-ror)
+      * QDaS: Quality driven data summarisation for effective storage management in Internet of Things
